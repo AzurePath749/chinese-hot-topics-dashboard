@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔥 全网热搜监控</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔥 全网热搜监控</h1>
+      <div class="header-right">
+        <span id="updateTime">--</span>
+        <button onclick="refreshAll()" class="btn">🔄 刷新</button>
+      </div>
+    </header>
+
+    <div class="platforms">
+      <button class="tab active" onclick="showPlatform('all')">全部</button>
+      <button class="tab" onclick="showPlatform('weibo')">微博</button>
+      <button class="tab" onclick="showPlatform('baidu')">百度</button>
+      <button class="tab" onclick="showPlatform('bilibili')">B站</button>
+      <button class="tab" onclick="showPlatform('zhihu')">知乎</button>
+      <button class="tab" onclick="showPlatform('thepaper')">澎湃</button>
+    </div>
+
+    <div class="section-title" id="sectionTitle">全平台热搜</div>
+    <div id="hotList"><div class="loading">加载中...</div></div>
+
+    <div class="section-title" style="margin-top:40px;">📝 选题推荐</div>
+    <div id="recommendList"><div class="loading">分析中...</div></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f0f1a; color: #e0e0e0; min-height: 100vh; }
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid #2a2a3a; }
+header h1 { font-size: 1.5rem; color: #fff; }
+.header-right { display: flex; gap: 12px; align-items: center; }
+#updateTime { color: #888; font-size: 0.85rem; }
+.btn { background: #3b82f6; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-size: 0.9rem; }
+.btn:hover { background: #2563eb; }
+.platforms { display: flex; gap: 8px; padding: 16px 0; overflow-x: auto; }
+.tab { background: #1e1e2e; border: 1px solid #2a2a3a; color: #888; padding: 6px 14px; border-radius: 20px; cursor: pointer; font-size: 0.85rem; white-space: nowrap; }
+.tab.active { background: #3b82f6; color: white; border-color: #3b82f6; }
+.section-title { color: #fff; font-size: 1rem; margin: 20px 0 12px; padding-bottom: 8px; border-bottom: 1px solid #2a2a3a; }
+.loading { color: #666; padding: 20px; text-align: center; }
+.item { background: #1a1a2e; border: 1px solid #2a2a3a; border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 12px; transition: border-color 0.2s; }
+.item:hover { border-color: #3b82f6; }
+.item-left { flex: 1; }
+.item-title { font-size: 0.95rem; color: #fff; margin-bottom: 4px; }
+.item-meta { font-size: 0.8rem; color: #666; }
+.item-right { text-align: right; flex-shrink: 0; }
+.item-hot { font-size: 1.1rem; font-weight: bold; color: #f87171; }
+.level-a { color: #f97316; font-size: 0.75rem; font-weight: bold; }
+.level-b { color: #eab308; font-size: 0.75rem; }
+.level-c { color: #888; font-size: 0.75rem; }
+.score { color: #888; font-size: 0.75rem; }
+.angle { color: #6b7280; font-size: 0.78rem; margin-top: 4px; }
+.platform-tag { display: inline-block; background: #2a2a3a; color: #888; font-size: 0.7rem; padding: 2px 8px; border-radius: 10px; margin-right: 6px; }
